@@ -1,4 +1,4 @@
-# 🦅 BÀI TẬP LỚN MÔN HỌC MÁY - BIRD CLASSIFICATION (CNN PYTORCH)
+# BÀI TẬP LỚN MÔN HỌC MÁY - BIRD CLASSIFICATION (CNN PYTORCH)
 ## Đề tài: “Nghiên cứu CNN trong phân loại các loài chim tương tự”
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1PHYD1HU0nq5P4hw4lFKnr5Zpsgb0N7GS?usp=sharing)
@@ -6,15 +6,15 @@
 [![PyTorch](https://img.shields.io/badge/PyTorch-2.0+-EE4C2C.svg?logo=pytorch&logoColor=white)](https://pytorch.org/)
 [![Gradio](https://img.shields.io/badge/Gradio-Web%20UI-orange.svg)](https://gradio.app/)
 
-> 🔗 **LIÊN KẾT QUAN TRỌNG:**
-> - 🚀 **Google Colab Notebook (Train trực tiếp trên GPU T4):** [Mở trên Google Colab](https://colab.research.google.com/drive/1PHYD1HU0nq5P4hw4lFKnr5Zpsgb0N7GS?usp=sharing)
-> - 📦 **Bộ dữ liệu CUB-200-2011 (Caltech):** [Tải trực tiếp CUB_200_2011.tgz (1.15 GB)](https://data.caltech.edu/records/65de6-vp158/files/CUB_200_2011.tgz?download=1)
-> - 🌐 **Trang chủ bộ dữ liệu:** [Caltech-UCSD Birds-200-2011 Official Record](https://data.caltech.edu/records/65de6-vp158)
-> - 💻 **GitHub Repository:** [https://github.com/cuongle4399/bird-classification](https://github.com/cuongle4399/bird-classification)
+> **LIÊN KẾT QUAN TRỌNG:**
+> - **Google Colab Notebook (Train trực tiếp trên GPU T4):** [Mở trên Google Colab](https://colab.research.google.com/drive/1PHYD1HU0nq5P4hw4lFKnr5Zpsgb0N7GS?usp=sharing)
+> - **Bộ dữ liệu CUB-200-2011 (Caltech):** [Tải trực tiếp CUB_200_2011.tgz (1.15 GB)](https://data.caltech.edu/records/65de6-vp158/files/CUB_200_2011.tgz?download=1)
+> - **Trang chủ bộ dữ liệu:** [Caltech-UCSD Birds-200-2011 Official Record](https://data.caltech.edu/records/65de6-vp158)
+> - **GitHub Repository:** [https://github.com/cuongle4399/bird-classification](https://github.com/cuongle4399/bird-classification)
 
 ---
 
-## 📖 MỤC LỤC
+## MỤC LỤC
 1. [Giới thiệu dự án](#1-giới-thiệu-dự-án)
 2. [Cấu trúc thư mục dự án](#2-cấu-trúc-thư-mục-dự-án)
 3. [Hướng dẫn chuẩn bị và cài đặt](#3-hướng-dẫn-chuẩn-bị-và-cài-đặt)
@@ -142,7 +142,7 @@ bird-cnn-project/
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1PHYD1HU0nq5P4hw4lFKnr5Zpsgb0N7GS?usp=sharing)
 
-> 🔗 **Đường dẫn trực tiếp:** [Mở Notebook trên Google Colab](https://colab.research.google.com/drive/1PHYD1HU0nq5P4hw4lFKnr5Zpsgb0N7GS?usp=sharing)  
+> **Đường dẫn trực tiếp:** [Mở Notebook trên Google Colab](https://colab.research.google.com/drive/1PHYD1HU0nq5P4hw4lFKnr5Zpsgb0N7GS?usp=sharing)  
 > Google Colab cung cấp GPU miễn phí (Tesla T4), là môi trường lý tưởng nhất để huấn luyện các mô hình CNN trong đồ án này.
 
 ### Các bước thực hiện:
@@ -191,7 +191,7 @@ Website được thiết kế để sử dụng **trọng số thực tế (chec
    http://127.0.0.1:7860
    ```
 4. **Trải nghiệm 3 tính năng chính:**
-   - **Tab 1 - Phân loại ảnh:** Tải ảnh một chú chim lên, nhấn "🚀 Phân loại ngay", xem kết quả tên loài, độ tin cậy % và thanh xác suất Top-5.
+   - **Tab 1 - Phân loại ảnh:** Tải ảnh một chú chim lên, nhấn "Phân loại", xem kết quả tên loài, độ tin cậy % và thanh xác suất Top-5.
    - **Tab 2 - Kết quả thực nghiệm:** Xem bảng số liệu độ chính xác, Macro-F1 và duyệt xem các biểu đồ huấn luyện, ma trận nhầm lẫn.
    - **Tab 3 - So sánh đối chứng mô hình:** Chọn hai mô hình (CNN A vs CNN B), tải 1 ảnh và bấm so sánh song song trên cùng một màn hình!
 
@@ -277,5 +277,5 @@ Trong quá trình thực hiện, sinh viên có thể gặp một số tình hu�
   - Bạn chỉ cần mở file `.docx` trong Microsoft Word hoặc Google Docs, chọn **File -> Save As -> Chọn định dạng PDF** là xong.
 
 ---
-**Chúc các bạn thực hiện thành công bài tập lớn và đạt kết quả nghiên cứu xuất sắc!** 🎓
+**Chúc các bạn thực hiện thành công bài tập lớn và đạt kết quả nghiên cứu xuất sắc!**
 
