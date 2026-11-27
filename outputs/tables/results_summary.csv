@@ -1,0 +1,4 @@
+﻿Experiment ID,Kiến trúc (Model),Tham số (Parameters),Test Accuracy (%),Macro Precision (%),Macro Recall (%),Macro F1-Score (%),Độ trễ suy luận (ms),Thông lượng (FPS),Số mẫu sai (Lỗi/Tổng)
+exp1_cnn_a_aug,CNN_A_Baseline,"440,296",9.87,9.79,10.02,8.61,0.98,1024.6,5222/5794
+exp2_cnn_b_aug,CNN_B_Deeper,"1,231,912",10.94,10.28,11.02,8.12,2.04,491.3,5160/5794
+exp3_cnn_a_no_aug,CNN_A_Baseline,"440,296",10.17,9.85,10.41,8.9,0.99,1012.1,5205/5794

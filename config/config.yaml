@@ -1,0 +1,141 @@
+# ==============================================================================
+# BIRD CNN PROJECT CONFIGURATION
+# Đề tài: Nghiên cứu CNN trong phân loại các loài chim tương tự
+# Bộ dữ liệu: CUB-200-2011 (Caltech-UCSD Birds-200-2011)
+# ==============================================================================
+
+project:
+  name: "bird-cnn-project"
+  title: "Nghiên cứu CNN trong phân loại các loài chim tương tự"
+  subject: "Học máy (Machine Learning)"
+  version: "1.0.0"
+  author: "Nhóm nghiên cứu Học máy"
+  institution: "Khoa Công nghệ Thông tin - Trường Đại học"
+  advisor: "Giảng viên hướng dẫn môn Học máy"
+  academic_year: "2026 - 2027"
+
+# ------------------------------------------------------------------------------
+# Dữ liệu và Dataset
+# ------------------------------------------------------------------------------
+data:
+  dataset_name: "CUB_200_2011"
+  download_url: "https://data.caltech.edu/records/65de6-vp158/files/CUB_200_2011.tgz?download=1"
+  archive_filename: "CUB_200_2011.tgz"
+  data_dir: "data"
+  raw_extract_dir: "data/CUB_200_2011"
+  images_dir: "data/CUB_200_2011/images"
+  metadata_dir: "data/CUB_200_2011"
+  selected_classes_path: "config/selected_classes.json"
+
+  # Cấu hình phạm vi lớp dữ liệu huấn luyện:
+  # - "all": Huấn luyện toàn bộ 200 loài trong bộ dữ liệu CUB-200-2011 (11.788 ảnh)
+  # - "all_warblers": Huấn luyện toàn bộ 25 loài chim họ Chích (1.490 ảnh)
+  # - Hoặc truyền danh sách cụ thể từng loài
+  default_classes: "all"
+
+# ------------------------------------------------------------------------------
+# Tiền xử lý và Data Augmentation
+# ------------------------------------------------------------------------------
+preprocessing:
+  image_size: [128, 128]
+  channels: 3
+  mean: [0.485, 0.456, 0.406]
+  std: [0.229, 0.224, 0.225]
+  val_split_ratio: 0.20
+  random_seed: 42
+
+augmentation:
+  enabled: true
+  horizontal_flip_prob: 0.5
+  rotation_degrees: 15
+  color_jitter:
+    brightness: 0.1
+    contrast: 0.1
+    saturation: 0.1
+
+# ------------------------------------------------------------------------------
+# Kiến trúc mô hình CNN (Không dùng Pretrained Weights)
+# ------------------------------------------------------------------------------
+models:
+  baseline:
+    name: "CNN_A_Baseline"
+    description: "Mô hình CNN cơ bản: 4 khối tích chập Conv-BN-ReLU-MaxPool, Global Avg Pooling và Dropout"
+    num_stages: 4
+    init_channels: 32
+    dropout_rate: 0.4
+
+  deeper:
+    name: "CNN_B_Deeper"
+    description: "Mô hình CNN sâu hơn: 4 khối modular (2 lớp Conv liên tiếp mỗi khối), Global Avg Pooling và 2 lớp Dense"
+    num_stages: 4
+    init_channels: 32
+    dropout_rate: 0.5
+
+# ------------------------------------------------------------------------------
+# Huấn luyện (Training hyperparameters)
+# ------------------------------------------------------------------------------
+training:
+  batch_size: 32
+  num_workers: 2
+  epochs: 30
+  learning_rate: 0.0005
+  weight_decay: 0.0001
+  optimizer: "Adam"
+  criterion: "CrossEntropyLoss"
+  lr_scheduler:
+    enabled: true
+    type: "ReduceLROnPlateau"
+    mode: "min"
+    factor: 0.5
+    patience: 4
+    min_lr: 0.00001
+  early_stopping:
+    enabled: false
+    patience: 15
+    min_delta: 0.001
+  mixed_precision: true
+
+# ------------------------------------------------------------------------------
+# Thiết kế thí nghiệm
+# ------------------------------------------------------------------------------
+experiments:
+  exp1:
+    id: "exp1_cnn_a_aug"
+    name: "CNN A (Baseline) + Data Augmentation"
+    model_type: "baseline"
+    use_augmentation: true
+    seed: 42
+  exp2:
+    id: "exp2_cnn_b_aug"
+    name: "CNN B (Deeper) + Data Augmentation"
+    model_type: "deeper"
+    use_augmentation: true
+    seed: 42
+  exp3:
+    id: "exp3_cnn_a_no_aug"
+    name: "CNN A (Baseline) - Không Augmentation"
+    model_type: "baseline"
+    use_augmentation: false
+    seed: 42
+
+# ------------------------------------------------------------------------------
+# Thư mục đầu ra và artifacts
+# ------------------------------------------------------------------------------
+paths:
+  outputs_dir: "outputs"
+  checkpoints_dir: "outputs/checkpoints"
+  logs_dir: "outputs/logs"
+  tables_dir: "outputs/tables"
+  predictions_dir: "outputs/predictions"
+  figures_dir: "outputs/figures"
+  reports_dir: "outputs/reports"
+
+# ------------------------------------------------------------------------------
+# Cấu hình Website (Gradio)
+# ------------------------------------------------------------------------------
+web:
+  host: "0.0.0.0"
+  port: 7860
+  share: false
+  theme: "soft"
+

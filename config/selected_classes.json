@@ -1,0 +1,74 @@
+{
+  "num_classes": 6,
+  "family": "Wood-Warblers (Họ Chích - Parulidae)",
+  "description": "6 loài chim họ Chích có ngoại hình tương đồng cao về kích thước, dáng mỏ và tông màu vàng - olive chủ đạo.",
+  "classes": [
+    {
+      "internal_label": 0,
+      "original_name": "161.Blue_winged_Warbler",
+      "display_name": "Blue-winged Warbler",
+      "vietnamese_name": "Chích cánh xanh",
+      "visual_features": "Thân màu vàng tươi, vạch đen mảnh ngang qua mắt, hai vạch trắng rõ trên nền cánh xám xanh."
+    },
+    {
+      "internal_label": 1,
+      "original_name": "165.Chestnut_sided_Warbler",
+      "display_name": "Chestnut-sided Warbler",
+      "vietnamese_name": "Chích hông hạt dẻ",
+      "visual_features": "Đỉnh đầu vàng, sọc màu hạt dẻ đặc trưng chạy dọc hai bên sườn, má trắng."
+    },
+    {
+      "internal_label": 2,
+      "original_name": "169.Magnolia_Warbler",
+      "display_name": "Magnolia Warbler",
+      "vietnamese_name": "Chích mộc lan",
+      "visual_features": "Bụng và ngực vàng với các dải sọc đen đậm hình giọt nước, đuôi có khoang trắng ở giữa."
+    },
+    {
+      "internal_label": 3,
+      "original_name": "172.Nashville_Warbler",
+      "display_name": "Nashville Warbler",
+      "vietnamese_name": "Chích Nashville",
+      "visual_features": "Đầu màu xám tro, vòng viền mắt màu trắng nổi bật, ức và bụng màu vàng đồng nhất."
+    },
+    {
+      "internal_label": 4,
+      "original_name": "180.Wilson_Warbler",
+      "display_name": "Wilson Warbler",
+      "vietnamese_name": "Chích Wilson",
+      "visual_features": "Toàn thân màu vàng chanh, trên đỉnh đầu có đốm đen tròn như chiếc mũ nhỏ bóng bẩy."
+    },
+    {
+      "internal_label": 5,
+      "original_name": "182.Yellow_Warbler",
+      "display_name": "Yellow Warbler",
+      "vietnamese_name": "Chích vàng",
+      "visual_features": "Toàn bộ lông màu vàng tươi sáng rực rỡ, ngực có các vệt sọc màu nâu đỏ hung nhạt."
+    }
+  ],
+  "class_to_idx": {
+    "161.Blue_winged_Warbler": 0,
+    "165.Chestnut_sided_Warbler": 1,
+    "169.Magnolia_Warbler": 2,
+    "172.Nashville_Warbler": 3,
+    "180.Wilson_Warbler": 4,
+    "182.Yellow_Warbler": 5
+  },
+  "idx_to_class": {
+    "0": "161.Blue_winged_Warbler",
+    "1": "165.Chestnut_sided_Warbler",
+    "2": "169.Magnolia_Warbler",
+    "3": "172.Nashville_Warbler",
+    "4": "180.Wilson_Warbler",
+    "5": "182.Yellow_Warbler"
+  },
+  "idx_to_display_name": {
+    "0": "Blue-winged Warbler",
+    "1": "Chestnut-sided Warbler",
+    "2": "Magnolia Warbler",
+    "3": "Nashville Warbler",
+    "4": "Wilson Warbler",
+    "5": "Yellow Warbler"
+  }
+}
+

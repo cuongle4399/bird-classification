@@ -1,0 +1,53 @@
+# Python & Caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+dist/
+*.egg-info/
+.installed.cfg
+*.egg
+.pytest_cache/
+
+# Jupyter & IDE
+.ipynb_checkpoints
+.vscode/
+.idea/
+.env
+
+# Large Datasets (khong push du lieu)
+data/CUB_200_2011/
+data/*.tgz
+data/*.tar.gz
+data/*.zip
+*.tgz
+*.zip
+*.tar.gz
+
+# Reports and Documents (khong push bai bao cao)
+*.docx
+*.pdf
+outputs/reports/
+reports/
+BaoCao_hocmay/
+
+# Checkpoints and Heavy Outputs (khong push weights va output nang)
+outputs/checkpoints/
+outputs/test_images/
+outputs/predictions/
+outputs/logs/
+outputs/figures/error_analysis_*
+outputs/tables/*_manifest.csv
+*.pt
+*.pth
+*.bin
+*.exe
+
+# Operating System
+.DS_Store
+Thumbs.db
